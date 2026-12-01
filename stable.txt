@@ -1,20 +1,30 @@
 track=stable
-version=4.0.16
-installer_url=https://github.com/Maxxim2k/unity-releases/releases/download/v4.0.16/Unity_4.0.16_installer.exe
-installer_sha256=84dc4674deb816f4477f5e6319076a67711a180bfbba17db2788badcb4ae8fbe
-installer_size=42031872
+version=4.0.18
+installer_url=https://github.com/Maxxim2k/unity-releases/releases/download/v4.0.18/Unity_4.0.18_installer.exe
+installer_sha256=55c95c1c8d1cef2649e83e270a0188b7a7d3baf7eb6b0599e78eda23615408b2
+installer_size=42627019
 min_firmware=3.5.0
-firmware_version=
-firmware_url=
-firmware_sha256=
+firmware_version=4.0.5
+firmware_url=https://github.com/Maxxim2k/unity-releases/releases/download/v4.0.18/Unity_Firmware_4.0.5.zip
+firmware_sha256=350204c451dd54bd152186597d7b8ec296d38de6bd4d9bbd1b19dcd00dac9d6f
 
-Compatible with firmware >= 3.5.x (no wire-protocol changes).
+Compatible with firmware >= 3.5.x (no wire-protocol changes). HEAT NOW needs tank firmware 4.0.5 or later.
+
+##### Added:
+- Tank page, AUDIO & MUSIC: four ON / OFF switches, Intro track, Float music, Exit track and Aux input, as Unity 3 had. A press is saved and sent to the tank straight away. Aux input ON also turns Float music ON; Float music OFF also turns Aux input OFF. The four switches cannot be changed while a session is running (pre-float to the exit track); the volume still can. The AUDIO choice on the dashboard card and these switches always show the same thing.
 
 ##### Changed:
-- Dashboard cards and the self-serve tile: the state badge (READY, FLOATING and so on) now sits to the right of the tank name.
-- Light, audio and volume bubbles at the top of every dashboard card, the self-serve tile and the tank page, the same size as the state badge: LIGHT ON / LIGHT OFF always, and AUDIO PLAYING with VOLUME MUTE / LOW / MEDIUM / HIGH while music plays in a session. The small light and audio chips under the tank picture are gone.
-- Float time and temperature rows show the unit with the label ("Float time (min)", "Float temperature (°F)") instead of inside the number box, on the dashboard and the tank page.
+- The tank screen is now titled "Tank Control".
+- Larger text: the small text on Tank Control, System Configuration and the top-left of each dashboard card is 2 points bigger. Buttons are unchanged.
+- Dashboard card: float time and float temperature share one line, and the AUDIO list shares the next line with a new LIGHT list. Pick a saved lighting preset there to send it to the tank. A tank whose colours were set by hand on the LIGHTS screen reads "Custom".
+- Self-serve: the floater's music and lighting steps are no longer limited to nine buttons. With ten or more, the list scrolls: swipe it or drag the wide bar on the right. In Self-Serve Setup you can now show as many as you like.
+- Self-serve lighting: "Inspection White" is now offered to floaters like any other preset. On a site already using self-serve it appears at the end of the lighting list, shown. Untick it in Self-Serve Setup if guests should not have it.
+- Tank page layout: the audio switches sit under the WATER and TIME LEFT boxes, then AUDIO & MUSIC, then TEMPERATURE. Float length, START PRE-FLOAT and APPLY CHANGES are in the right column under the equipment list.
+- Tank page: equipment that is running or on is highlighted. Temperature and volume rows line up in columns. The float length box holds three and four digit times. The audio track list is wider.
+- The audio track choice (Tank Control and the dashboard card) and the card's LIGHT list cannot be changed while a session is running.
+- Advanced Control: larger text, and each row now reads label, unit (min / sec / °F), then the − number + buttons, with the unit no longer inside the box.
+- System Configuration: the self-serve captions sit above the SELF-SERVE and SELF-SERVE SETUP buttons.
+- Support Center: the User Guide is the 4.0.18 edition.
 
 ##### Fixed:
-- During the intro track the card no longer shows a wrong "5 min remaining". The tank does not count down in the intro or exit track; the card now says "float starts after the intro" or "exit music playing", and the tank page's TIME LEFT shows a dash.
-- TURN LIGHT ON / OFF on the dashboard now says "TURNING LIGHT ON…" / "TURNING LIGHT OFF…" until the tank reports the change (8 seconds at most), and the LIGHT ON / OFF bubble shows the light's state.
+- Pump Scheduler: the start and stop time boxes are larger, with room round the digits and big up / down arrows (the digits were cut off at the edge of the box). Tap the hour, the minutes or AM / PM, then the arrows. The help text in that window is no longer cut short in themes with a wide font.
